@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+build/
+dist/
+*.egg-info/
+.DS_Store
+scored.csv
+wine.zip
+report.html
+smoke.html
+audit.html

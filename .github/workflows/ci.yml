@@ -1,0 +1,36 @@
+name: Tests
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        include:
+          - python: "3.9"
+            numpy: numpy==1.23.0
+          - python: "3.12"
+            numpy: numpy
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install . "${{ matrix.numpy }}"
+      - run: python -m unittest discover -v -s tests
+      - run: queueprism demo.csv --baseline base --budget 0.25
+      - run: queueprism-report demo.csv --baseline base --budget 0.35 --seed 57 --repeats 50 --out smoke.html
+  package:
+    needs: test
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: python -m pip install build twine
+      - run: python -m build
+      - run: python -m twine check --strict dist/*

@@ -1,0 +1,4 @@
+include demo.csv demo.html
+recursive-include tests *.py
+recursive-include examples *.md *.py *.gif *.html *.csv
+recursive-include audit *.md *.py *.log *.txt

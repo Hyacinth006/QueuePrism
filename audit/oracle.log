@@ -1,0 +1,7 @@
+Forest A B C D 1175 1227 1175 1238
+WithinRank A B C D 1175 1175 1143 1143
+RoundedForest A B C D 1175 1223 1177 1224
+rounding mismatches in legacy draw grid 0
+leakage percentile limits [[-3.80548791  0.24981582 -3.35341241]
+ [-0.96264559  2.76826055 -0.52995252]]
+PASS 228 rows, 1140 numeric fields

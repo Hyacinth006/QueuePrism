@@ -1,0 +1,32 @@
+test_bad_repeat (test_audit.Audit) ... ok
+test_distinct (test_audit.Audit) ... ok
+test_rounding (test_audit.Audit) ... ok
+test_bad_input (test_core.Review) ... ok
+test_budget (test_core.Review) ... ok
+test_explicit_cluster_draws (test_core.Review) ... ok
+test_reallocation (test_core.Review) ... ok
+test_ties (test_core.Review) ... ok
+test_grid (test_inputs.Checks) ... ok
+test_id_errors (test_inputs.Checks) ... ok
+test_invalid (test_inputs.Checks) ... ok
+test_join (test_inputs.Checks) ... ok
+test_overwrite (test_inputs.Checks) ... ok
+test_report (test_inputs.Checks) ... ok
+test_tie (test_inputs.Checks) ... ok
+test_allocation (test_report.Checks) ... ok
+test_curve (test_report.Checks) ... ok
+test_html (test_report.Checks) ... ok
+test_rank (test_report.Checks) ... ok
+test_symmetry (test_report.Checks) ... ok
+test_bounds (test_review.ReviewTests) ... ok
+test_grid_tie_even_if_primary_has_none (test_review.ReviewTests) ... ok
+test_labels (test_review.ReviewTests) ... ok
+test_snapshot_assets (test_review.ReviewTests) ... ok
+test_bad (test_scan.TestScan) ... ok
+test_expanded (test_scan.TestScan) ... ok
+test_ties (test_scan.TestScan) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 0.100s
+
+OK
